@@ -1,0 +1,14 @@
+---
+title: The lmu-osc-bot Account
+subtitle: Our shared machine account for reaching GitHub from the OSC server
+---
+
+**`lmu-osc-bot`** is a machine account --- a GitHub account that belongs to the OSC rather than to a person. Its primary purpose is to run `git pull` and `git push` against our repositories **from the OSC server**, so that no one has to put a personal GitHub account's credentials on the server. The account's SSH key is restricted, so even if it were copied off the server it would be of limited use.
+
+It is a shared account, so use it only for what it exists for: Git operations on the server. For your own work on your own machine, keep using your personal GitHub account.
+
+## Access
+
+**Felix and Malika** hold the login details, including the 2FA setup. Ask either of them if you need to use the account. The finer details of how the account and its SSH key are configured are in the [`server-admin-howto`](https://gitlab.lrz.de/lmu-open-science-center/server-admin-howto) repository on [LRZ GitLab](/lrz-gitlab/index.qmd).
+
+See [OSC Server](/misc-topics/osc-server.qmd) for the server itself.

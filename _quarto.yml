@@ -64,6 +64,8 @@ website:
                 text: "Membership and Permissions"
               - href: github/lmu-osc-organization/two-factor-authentication.qmd
                 text: "Two-Factor Authentication (2FA)"
+              - href: github/lmu-osc-organization/lmu-osc-bot.qmd
+                text: "The lmu-osc-bot Account"
           - href: github/our-repositories.qmd
             text: "Our Repositories"
           - href: github/working-practices.qmd
