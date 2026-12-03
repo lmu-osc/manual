@@ -19,6 +19,7 @@ Our primary server is hosted at **lmpp10e-osc.srv.mwn.de**. This is the machine 
 
 - The server is managed in partnership with the LMU IT department, under a support and maintenance contract.
 - Very few team members need direct server access. **Felix** is the first point of contact for any server-related questions, issues, or requests for new user accounts.
+- Anything on the server that needs to reach GitHub does so through our shared [`lmu-osc-bot`](../github/lmu-osc-organization/lmu-osc-bot.llms.md) account, not through anyone’s personal GitHub account.
 - Backups are performed regularly by the LMU IT infrastructure — speak to Felix if you need details on restore procedures.
 - Detailed internal documentation on the server setup (configuration files, service-specific setup, etc.) is maintained in our private **LRZ GitLab** repository, accessible to team members with appropriate permissions.
   - https://gitlab.lrz.de/lmu-open-science-center/server-admin-howto

@@ -20,6 +20,7 @@ A **GitHub Organization** is a shared workspace where several people collaborate
 | [Organization Features](../../github/lmu-osc-organization/organization-features.llms.md) | Teams and repository roles, Discussions, and Projects. |
 | [Membership and Permissions](../../github/lmu-osc-organization/membership-and-permissions.llms.md) | Membership types, base permissions, who can do what, and onboarding and offboarding. |
 | [Two-Factor Authentication (2FA)](../../github/lmu-osc-organization/two-factor-authentication.llms.md) | Our 2FA requirement, and the methods we recommend. |
+| [The lmu-osc-bot Account](../../github/lmu-osc-organization/lmu-osc-bot.llms.md) | Our shared machine account for reaching GitHub from the OSC server. |
 
 ------------------------------------------------------------------------
 
