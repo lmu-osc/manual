@@ -1,5 +1,8 @@
 project:
   type: tutorial-template
+  # including brand below due to a known bug when trying to quarto preview individual pages: https://github.com/quarto-dev/quarto-cli/issues/14783
+  # bug likely to be fixed in Quarto 1.12 at which point this brand code should be redundant
+  brand: _extensions/lmu-osc/osc-brand/brand.yml
 
 repo-url: https://github.com/lmu-osc/manual
 
