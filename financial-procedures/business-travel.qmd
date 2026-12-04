@@ -5,7 +5,7 @@ title: "Submitting Requests for & Reimbursement of Business Travel for OSC Staff
 Business and training trips must be generally approved before departure. In the Department of Psychology trip requests are submitted via the platform of travelLMU.
 
 ## Required Steps
-1) **Traveller:**
+1) **Traveler:**
      Submits application
 2) **Supervisor:**
      Approves the request
@@ -37,13 +37,34 @@ For security reasons, access to travelLMU requires the following **two prerequis
 ### Support
 If you have questions or problems, please contact your department's administrative office first. If your question cannot be resolved, please contact your administrative office management (Geschäftsstellenleitung) by email. They will support you and initiate the necessary steps.  
 
-If you require technical support, please contact it.support@verwaltung-uni-muenchen.de
+If you require technical support, please contact `it.support@verwaltung-uni-muenchen.de`
 
 ### Training materials and videos in English
 More information and training material: [Digitalization of the Business Travel Process | ZUV Serviceportal](https://www.serviceportal.verwaltung.uni-muenchen.de/internationals/travel/introduction-to-travel-lmu/introduction-to-travellmu/index.html)
 
-# Reimbursement of Business Travel for OSC Staff
+
+## Reimbursement of Business Travel for OSC Staff
 The following bullet points outline the documents required for reimbursement of business travel by OSC staff.
+
+::: {.callout-important}
+- Reimbursements are **not possible via travelLMU**.
+- It is **mandatory to submit the receipts & comparison offers** for all travels with reimbursement.
+- If you **waive the reimbursement option in travelLMU**, you will **NOT be able to switch** to the “with reimbursement” option later during the settlement process!
+:::
+
+::: {.callout-caution}
+- User **data must not be shared**. If administrative offices fill out the application on behalf of the traveler, the following option must be selected: *“I am submitting this travel request on behalf of someone else. I have the appropriate power of attorney.”*
+- For reimbursement purposes, **only the amounts entered in the form are considered**; not all uploaded receipts are taken into account. 
+    - *Example: If the amount for taxi fare was not entered under “Travel Expenses,” that amount will not be reimbursed, even if a taxi receipt was uploaded as proof.*
+:::
+
+::: {.callout-note title="Who has access to the receipts?" collapse="true"}
+- Only travellers and the travel expense account can access the receipts as for now
+- The roles in the tool neither include the office management nor the secretary
+    - You can include them into the process, if it is regulated internally within the chair that the supervisor forwards the process in the tool to the chair assistant as the 'authorized manager'
+- The secretary then enters the AOST and gives the process back to the supervisor so that they can either pass the business trip to the travel expense office in a personal union as the official person in charge of management or appoint an official person in charge of management (e.g., project manager / project admin)
+::: 
+
 
 ## Required Documents
 
