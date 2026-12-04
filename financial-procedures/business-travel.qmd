@@ -5,54 +5,42 @@ title: "Submitting Requests for & Reimbursement of Business Travel for OSC Staff
 Business and training trips must be generally approved before departure. In the Department of Psychology trip requests are submitted via the platform of travelLMU.
 
 ## Required Steps
-    👤Traveller: 
-        Submits application
-
-
-    👤Supervisor: 
-        Approves the request
-
-
-    👤Authorized Officer: 
+1) **Traveller:**
+     Submits application
+2) **Supervisor:**
+     Approves the request
+3) **Authorized Officer:**
         Enters the transaction, verifies funding, and forwards the request to the travel expense department.
-        ::: {.callout-note title="Who is authorized?" collapse="true"}
-        This role cannot be performed by the secretariats but must be carried out by a professor or project manager.
+
         
-        ##Per approval of the president all professors in salary grades W2 and W3 are authorized to approve their own travel requests in the system (with some exceptions); they are therefore both travelers and supervisors. ) -> not so relevant?([reisegenehmigung-prof-w2-w3.pdf](https://www.serviceportal.verwaltung.uni-muenchen.de/services/personal/_formulare/reisekosten/reisegenehmigung-prof-w2-w3.pdf))
+::: {.callout-note title="Who is an Authorized Officer?" collapse="true"}
+This role cannot be performed by the secretariats but must be carried out by a professor or project manager.
+::: 
 
-        ::: 
+## How to access travelLMU
+Anyone with a **lmu.de email address** can use travelLMU. 
+For security reasons, access to travelLMU requires the following **two prerequisites**:
+
+- Connection to the MWN or the LMU Administrative Network (if necessary, via VPN). 
+    - Further information on VPN access is available [online](https://www.lmu.de/en/about-lmu/structure/central-university-administration/it-services-division/it-service-desk/central-it-services/vpn-eduvpn/).
+    - If you want to log in on your laptop or tablet, please use the edu-VPN Client. With the OpenVPN Client this is not possible as for now. You can install the edu-VPN Client over the Workspace ONE Intelligent Hub.
+- Activated multi-factor authentication (MFA) using an authenticator app on your smartphone or a Yubikey/Passkey.
+    - Further information on setting up MFA is available below and [online](https://www.lmu.de/en/about-lmu/structure/central-university-administration/it-services-division/it-service-desk/central-it-services/vpn-eduvpn/).
+
+::: {.callout-note title="How to activate MFA" collapse="true"}
+- If you do not use MFA, you need to register a security factor (Authenticator-App; Yubikey/Passkey) via the  LMU MFA-Enrollment-App ([MFA-Enrollment](https://login.lmu.de/mfa-enrollment/index.html)).
+- A free Yubikey-order is possible via the [Service-Portal](https://www.serviceportal.verwaltung.uni-muenchen.de/services/it/infrastrukturdienste/lmu-benutzerkennung/assets/yubikey_bestellung/index.html)
+- If travelLMU can’t be selected yet, you can put campusLMU instead.
+::: 
 
 
-
-
-
-
-
-## Access travelLMU
-
-
-Anyone with a lmu.de email address can use travelLMU.
-For security reasons, multi-factor authentication (using an authenticator app on your smartphone or a Yubikey/Passkey) is required to log in to travelLMU.
-
-
-Sign up: https://staging-next.digital.verwaltung.uni-muenchen.de/
-
-
-## How to get access to travelLMU?
-For security reasons, access to travelLMU requires the following two prerequisites:
-Connection to the MWN or the LMU Administrative Network (if necessary, via VPN). Further information on VPN access is available online.
-If you want to log in on your laptop or tablet, please use the edu-VPN Client. With the OpenVPN Client this is not possible as for now. You can install the edu-VPN Client over the Workspace ONE Intelligent Hub.
-Activated multi-factor authentication (MFA). Further information on setting up MFA is available online.
-If you do not use MFA, you need to register a security factor (Authenticator-App; Yubikey/Passkey) via the  LMU MFA-Enrollment-App (MFA-Enrollment) 
-A free Yubikey-order is possible via: https://www.serviceportal.verwaltung.uni-muenchen.de/services/it/infrastrukturdienste/lmu-benutzerkennung/assets/yubikey_bestellung/index.html
- If travelLMU can’t be selected yet, you can put campusLMU instead.
-
-## Support
+### Support
 If you have questions or problems, please contact your department's administrative office first. If your question cannot be resolved, please contact your administrative office management (Geschäftsstellenleitung) by email. They will support you and initiate the necessary steps.  
-If you require technical support, please contact it.support@verwaltung-uni-muenchen.de
-Training materials and videos in English
-More information and training material: travelLMU: Digitalization of the Business Travel Process | ZUV Serviceportal
 
+If you require technical support, please contact it.support@verwaltung-uni-muenchen.de
+
+### Training materials and videos in English
+More information and training material: [Digitalization of the Business Travel Process | ZUV Serviceportal](https://www.serviceportal.verwaltung.uni-muenchen.de/internationals/travel/introduction-to-travel-lmu/introduction-to-travellmu/index.html)
 
 # Reimbursement of Business Travel for OSC Staff
 The following bullet points outline the documents required for reimbursement of business travel by OSC staff.
