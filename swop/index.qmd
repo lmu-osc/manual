@@ -19,6 +19,11 @@ title: "Switch to Open Program (SwOP)"
 - PI onboarding presentation: google slides - template tba 
 - offboarding session: google slides, mural board, prints of the research cycle to work on - template tba 
 - feedback survey: a GitLab repository - template tba 
+- research project template on the group's LRZ GitLab (details in the [LRZ GitLab how-to guides](/lrz-gitlab/index.qmd#how-to-guides)):
+    1. Create a subgroup for templates in the group (any name, e.g. `templates`).
+    2. Import the [OSC research project template](https://github.com/lmu-osc/research-project-template) into this subgroup.
+    3. Adapt it to the group's handbook.
+    4. Select the subgroup in the group's *Settings > General > Custom project templates*.
 
 ## Lessons Learned and Iterative Improvements
 
