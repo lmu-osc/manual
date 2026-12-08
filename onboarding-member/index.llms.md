@@ -10,6 +10,8 @@ The onboarding process goes beyond creating the member’s profile page on the w
 
 After accepting a new member, complete the following tasks:
 
+[Send Onboarding Email to the Prospective Member or Fellow](../onboarding-member/email-templates.llms.md)
+
 [Update the Member Management sheet](../onboarding-member/member-management-sheet.llms.md)
 
 [Add the member to the Members Publications (Bibliometrics) sheet](../onboarding-member/bibliography.llms.md)

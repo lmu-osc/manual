@@ -951,6 +951,7 @@ if (location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') {
 <h1>Onboarding Checklist</h1>
 <p>After accepting a new member, complete the following tasks:</p>
 <ul class="task-list">
+<li><label><input type="checkbox"><a href="../onboarding-member/email-templates.html">Send Onboarding Email to the Prospective Member or Fellow</a></label></li>
 <li><label><input type="checkbox"><a href="../onboarding-member/member-management-sheet.html">Update the Member Management sheet</a></label></li>
 <li><label><input type="checkbox"><a href="../onboarding-member/bibliography.html">Add the member to the Members Publications (Bibliometrics) sheet</a></label></li>
 <li><label><input type="checkbox"><a href="../onboarding-member/mailing-lists.html">Add the member to the appropriate mailing lists</a></label></li>
@@ -1588,10 +1589,11 @@ if (location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') {
 <span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>After accepting a new member, complete the following tasks:</span>
 <span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> <span class="co">[</span><span class="ot">Update the Member Management sheet</span><span class="co">](member-management-sheet.qmd)</span></span>
-<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> <span class="co">[</span><span class="ot">Add the member to the Members Publications (Bibliometrics) sheet</span><span class="co">](bibliography.qmd)</span></span>
-<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> <span class="co">[</span><span class="ot">Add the member to the appropriate mailing lists</span><span class="co">](mailing-lists.qmd)</span></span>
-<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> <span class="co">[</span><span class="ot">Create a profile page on the OSC website</span><span class="co">](profile-page.qmd)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></div>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> <span class="co">[</span><span class="ot">Send Onboarding Email to the Prospective Member or Fellow</span><span class="co">](email-templates.qmd)</span></span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> <span class="co">[</span><span class="ot">Update the Member Management sheet</span><span class="co">](member-management-sheet.qmd)</span></span>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> <span class="co">[</span><span class="ot">Add the member to the Members Publications (Bibliometrics) sheet</span><span class="co">](bibliography.qmd)</span></span>
+<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> <span class="co">[</span><span class="ot">Add the member to the appropriate mailing lists</span><span class="co">](mailing-lists.qmd)</span></span>
+<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> <span class="co">[</span><span class="ot">Create a profile page on the OSC website</span><span class="co">](profile-page.qmd)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></div>
 </div></div></div></div></div>
 </div> <!-- /content -->
 <footer class="footer">
@@ -1693,6 +1695,55 @@ if (location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') {
     </div>
   </div>
 </footer>
+
+<script>
+document.addEventListener("click", async function(event) {
+
+  // Identify which copy button was clicked
+  const button = event.target.closest(".copy-email");
+
+  if (!button) return;
+
+  const emailId = button.dataset.email;
+  const email = document.getElementById(emailId);
+
+  if (!email) {
+    console.error("Email template not found:", emailId);
+    return;
+  }
+
+  const clone = email.cloneNode(true);
+
+  // Add paragraph spacing
+  clone.querySelectorAll("p").forEach(p => {
+    p.style.margin = "0 0 12pt 0";
+  });
+
+  const html = clone.innerHTML;
+  const plainText = clone.innerText || clone.textContent;
+
+  try {
+    const clipboardItem = new ClipboardItem({
+      "text/html": new Blob([html], { type: "text/html" }),
+      "text/plain": new Blob([plainText], { type: "text/plain" })
+    });
+
+    await navigator.clipboard.write([clipboardItem]);
+
+    const originalText = button.innerText;
+    button.innerText = "Copied!";
+
+    setTimeout(() => {
+      button.innerText = originalText;
+    }, 2000);
+
+  } catch (error) {
+    console.error("Could not copy email:", error);
+    alert("Copying failed. Please select the email manually.");
+  }
+
+});
+</script>
 
 
 
