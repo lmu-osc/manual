@@ -223,6 +223,7 @@ format:
       - footer/footer-style.css
     include-after-body:
       - file: footer/footer.html
+      - file: scripts/copy-email.html
 
 editor: source
 bibliography: references.bib
