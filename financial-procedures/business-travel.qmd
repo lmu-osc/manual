@@ -33,6 +33,7 @@ For security reasons, access to travelLMU requires the following **two prerequis
 - If travelLMU can’t be selected yet, you can put campusLMU instead.
 ::: 
 
+You can access travelLMU here: [https://digital.verwaltung.uni-muenchen.de](https://digital.verwaltung.uni-muenchen.de)
 
 ### Support
 If you have questions or problems, please contact your department's administrative office first. If your question cannot be resolved, please contact your administrative office management (Geschäftsstellenleitung) by email. They will support you and initiate the necessary steps.  
@@ -47,7 +48,7 @@ More information and training material: [Digitalization of the Business Travel P
 The following bullet points outline the documents required for reimbursement of business travel by OSC staff.
 
 ::: {.callout-important}
-- Reimbursements are **not possible via travelLMU**.
+- Retroactive payments are **not possible via travelLMU**.
 - It is **mandatory to submit the receipts & comparison offers** for all travels with reimbursement.
 - If you **waive the reimbursement option in travelLMU**, you will **NOT be able to switch** to the “with reimbursement” option later during the settlement process!
 :::
