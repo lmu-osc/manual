@@ -3150,7 +3150,7 @@
     "href": "github/review.html#learning-resources",
     "title": "Git and GitHub Review",
     "section": "Learning resources",
-    "text": "Learning resources\n\nOSC introductory tutorials\nThese two tutorials are designed for beginners and use RStudio, which is common among OSC members:\n\nIntroduction to RStudio, Git, and GitHub — covers the very basics: creating a repository, staging, committing, pushing, and setting up SSH.\nCollaborative RStudio, Git, and GitHub — dives into collaboration: branches, pull requests, and working with others.\n\n\n\nRecommended video tutorials\n\nGit Branching and Merging (GitHub) — a 1 hour walkthrough of branching and merging, including a discussion of merge conflicts. This is a good follow-up to the OSC tutorials above.\nGit & GitHub Crash Course (Boot.dev) — a hands-on, visual walkthrough. The same content is available as an interactive tutorial on the Boot.dev website (free tier available). Consider doing the interactive version first, then watch the video to reinforce the concepts. This is a longer tutorial (~4 hour video), but really helps you understand the fundamentals rather than just memorizing commands.\n\n\n\nCommit messages\n\nHow to Write a Git Commit Message by Chris Beams — the definitive guide (~15-minute read).\nThe Art of Writing Meaningful Git Commit Messages — a complementary take with practical examples.\n\n\n\nOfficial documentation\n\nGit Book — the official, comprehensive resource. Chapters 2 and 3 cover everything you need to get started.\nGitHub Docs — guides for all GitHub features, including pull requests, issues, and organisation management.",
+    "text": "Learning resources\n\n\n\n\n\n\nImportantFor Windows Users!\n\n\n\nBefore proceeding, run the following command in your terminal to prevent Git from introducing Windows-style (CRLF) line endings into files: git config --global core.autocrlf input\nYou only need to run this command once per computer.\n\n\n\nOSC introductory tutorials\nThese two tutorials are designed for beginners and use RStudio, which is common among OSC members:\n\nIntroduction to RStudio, Git, and GitHub — covers the very basics: creating a repository, staging, committing, pushing, and setting up SSH.\nCollaborative RStudio, Git, and GitHub — dives into collaboration: branches, pull requests, and working with others.\n\n\n\nRecommended video tutorials\n\nGit Branching and Merging (GitHub) — a 1 hour walkthrough of branching and merging, including a discussion of merge conflicts. This is a good follow-up to the OSC tutorials above.\nGit & GitHub Crash Course (Boot.dev) — a hands-on, visual walkthrough. The same content is available as an interactive tutorial on the Boot.dev website (free tier available). Consider doing the interactive version first, then watch the video to reinforce the concepts. This is a longer tutorial (~4 hour video), but really helps you understand the fundamentals rather than just memorizing commands.\n\n\n\nCommit messages\n\nHow to Write a Git Commit Message by Chris Beams — the definitive guide (~15-minute read).\nThe Art of Writing Meaningful Git Commit Messages — a complementary take with practical examples.\n\n\n\nOfficial documentation\n\nGit Book — the official, comprehensive resource. Chapters 2 and 3 cover everything you need to get started.\nGitHub Docs — guides for all GitHub features, including pull requests, issues, and organisation management.",
     "crumbs": [
       "Home",
       "GitHub Organization",
@@ -3636,7 +3636,7 @@
     "href": "swop/index.html#material-used",
     "title": "Switch to Open Program (SwOP)",
     "section": "Material used",
-    "text": "Material used\n\nMemorundum of understanding, structure interview, table of homewwork and all spaces needed for working through the consultations: SwOP working doc template\nonboarding survey: a GitLab repository to which SwOP group members are invited (to see results and quarto report) - template tba\nPI onboarding presentation: google slides - template tba\noffboarding session: google slides, mural board, prints of the research cycle to work on - template tba\nfeedback survey: a GitLab repository - template tba",
+    "text": "Material used\n\nMemorundum of understanding, structure interview, table of homewwork and all spaces needed for working through the consultations: SwOP working doc template\nonboarding survey: a GitLab repository to which SwOP group members are invited (to see results and quarto report) - template tba\nPI onboarding presentation: google slides - template tba\noffboarding session: google slides, mural board, prints of the research cycle to work on - template tba\nfeedback survey: a GitLab repository - template tba\nresearch project template on the group’s LRZ GitLab (details in the LRZ GitLab how-to guides):\n\nCreate a subgroup for templates in the group (any name, e.g. templates).\nImport the OSC research project template into this subgroup.\nAdapt it to the group’s handbook.\nSelect the subgroup in the group’s Settings &gt; General &gt; Custom project templates.",
     "crumbs": [
       "Home",
       "Switch to Open Program"
@@ -3872,6 +3872,17 @@
     "title": "LRZ GitLab",
     "section": "Access",
     "text": "Access\nYou will likely only need to access this GitLab instance if you are working on the services covered in the server-admin-howto repo or contributing to the Bibliometrics project. If you need access, please ask Felix or Malika to add you to the group with at least Developer permissions (or Owner permissions if you need to manage the repositories).\nYou can log in using your LMU SSO credentials at the following URL:\nhttps://gitlab.lrz.de/lmu-open-science-center/",
+    "crumbs": [
+      "Home",
+      "LRZ GitLab"
+    ]
+  },
+  {
+    "objectID": "lrz-gitlab/index.html#how-to-guides",
+    "href": "lrz-gitlab/index.html#how-to-guides",
+    "title": "LRZ GitLab",
+    "section": "How-To Guides",
+    "text": "How-To Guides\n\nImport a Public Repository\n\nSelect New project &gt; Import project &gt; Repository by URL.\nEnter the repository URL (e.g., https://github.com/lmu-osc/research-project-template.git) and leave Username and Password empty. If a password manager fills them in, the import fails.\n\nThe GitHub import option only works after connecting your GitHub account, so for a one-time copy, Repository by URL is simpler.\n\nRead the GitLab docs: Migrate through a Git URL.\n\n\n\nSet Up Group Project Templates\n\nCreate a subgroup for your templates (any name, e.g. templates) and add the template projects to it (on GitLab, a project is a repository).\nIn the group’s Settings &gt; General &gt; Custom project templates, select this subgroup (requires the Owner role).\n\nGroup members then find the templates under New project &gt; Create from template &gt; Group.\nIn template READMEs, write placeholders in square brackets ([projectname]): GitLab hides text in angle brackets.\n\nRead the GitLab docs: Custom project templates for groups.",
     "crumbs": [
       "Home",
       "LRZ GitLab"

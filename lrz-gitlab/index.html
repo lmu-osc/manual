@@ -921,6 +921,11 @@ if (location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') {
   <li><a href="#overview" id="toc-overview" class="nav-link active" data-scroll-target="#overview">Overview</a></li>
   <li><a href="#whats-hosted-here" id="toc-whats-hosted-here" class="nav-link" data-scroll-target="#whats-hosted-here">What’s Hosted Here</a></li>
   <li><a href="#access" id="toc-access" class="nav-link" data-scroll-target="#access">Access</a></li>
+  <li><a href="#how-to-guides" id="toc-how-to-guides" class="nav-link" data-scroll-target="#how-to-guides">How-To Guides</a>
+  <ul class="collapse">
+  <li><a href="#import-a-public-repository" id="toc-import-a-public-repository" class="nav-link" data-scroll-target="#import-a-public-repository">Import a Public Repository</a></li>
+  <li><a href="#set-up-group-project-templates" id="toc-set-up-group-project-templates" class="nav-link" data-scroll-target="#set-up-group-project-templates">Set Up Group Project Templates</a></li>
+  </ul></li>
   </ul>
 <div class="toc-actions"><ul><li><a href="https://github.com/lmu-osc/manual/edit/main/lrz-gitlab/index.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/lmu-osc/manual/blob/main/lrz-gitlab/index.qmd" class="toc-action"><i class="bi empty"></i>View source</a></li><li><a href="https://github.com/lmu-osc/manual/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></nav>
     </div>
@@ -961,10 +966,36 @@ if (location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') {
 <p>You will likely only need to access this GitLab instance if you are working on the services covered in the <code>server-admin-howto</code> repo or contributing to the Bibliometrics project. If you need access, please ask Felix or Malika to add you to the group with at least <strong>Developer</strong> permissions (or <strong>Owner</strong> permissions if you need to manage the repositories).</p>
 <p>You can log in using your LMU SSO credentials at the following URL:</p>
 <p><a href="https://gitlab.lrz.de/lmu-open-science-center/" class="uri">https://gitlab.lrz.de/lmu-open-science-center/</a></p>
+</section>
+<section id="how-to-guides" class="level2">
+<h2 class="anchored" data-anchor-id="how-to-guides">How-To Guides</h2>
+<section id="import-a-public-repository" class="level3">
+<h3 class="anchored" data-anchor-id="import-a-public-repository">Import a Public Repository</h3>
+<ol type="1">
+<li>Select <em>New project &gt; Import project &gt; Repository by URL</em>.</li>
+<li>Enter the repository URL (e.g., <code>https://github.com/lmu-osc/research-project-template.git</code>) and leave <em>Username</em> and <em>Password</em> empty. If a password manager fills them in, the import fails.</li>
+</ol>
+<p>The <em>GitHub</em> import option only works after connecting your GitHub account, so for a one-time copy, <em>Repository by URL</em> is simpler.</p>
+<blockquote class="blockquote">
+<p><strong>Read the GitLab docs:</strong> <a href="https://docs.gitlab.com/user/import/third_party_systems/repo_by_url/">Migrate through a Git URL</a>.</p>
+</blockquote>
+</section>
+<section id="set-up-group-project-templates" class="level3">
+<h3 class="anchored" data-anchor-id="set-up-group-project-templates">Set Up Group Project Templates</h3>
+<ol type="1">
+<li>Create a subgroup for your templates (any name, e.g.&nbsp;<code>templates</code>) and add the template projects to it (on GitLab, a project is a repository).</li>
+<li>In the group’s <em>Settings &gt; General &gt; Custom project templates</em>, select this subgroup (requires the <em>Owner</em> role).</li>
+</ol>
+<p>Group members then find the templates under <em>New project &gt; Create from template &gt; Group</em>.</p>
+<p>In template READMEs, write placeholders in square brackets (<code>[projectname]</code>): GitLab hides text in angle brackets.</p>
+<blockquote class="blockquote">
+<p><strong>Read the GitLab docs:</strong> <a href="https://docs.gitlab.com/user/group/custom_project_templates/">Custom project templates for groups</a>.</p>
+</blockquote>
 
 
 <!-- -->
 
+</section>
 </section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
@@ -1600,7 +1631,29 @@ if (location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') {
 <span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a>You can log in using your LMU SSO credentials at the following URL:</span>
 <span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a><span class="ot">&lt;https://gitlab.lrz.de/lmu-open-science-center/&gt;</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></div>
+<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a><span class="ot">&lt;https://gitlab.lrz.de/lmu-open-science-center/&gt;</span></span>
+<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a><span class="fu">## How-To Guides</span></span>
+<span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-24"><a href="#cb1-24" aria-hidden="true" tabindex="-1"></a><span class="fu">### Import a Public Repository</span></span>
+<span id="cb1-25"><a href="#cb1-25" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-26"><a href="#cb1-26" aria-hidden="true" tabindex="-1"></a><span class="ss">1. </span>Select *New project &gt; Import project &gt; Repository by URL*.</span>
+<span id="cb1-27"><a href="#cb1-27" aria-hidden="true" tabindex="-1"></a><span class="ss">2. </span>Enter the repository URL (e.g., <span class="in">`https://github.com/lmu-osc/research-project-template.git`</span>) and leave *Username* and *Password* empty. If a password manager fills them in, the import fails.</span>
+<span id="cb1-28"><a href="#cb1-28" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-29"><a href="#cb1-29" aria-hidden="true" tabindex="-1"></a>The *GitHub* import option only works after connecting your GitHub account, so for a one-time copy, *Repository by URL* is simpler.</span>
+<span id="cb1-30"><a href="#cb1-30" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-31"><a href="#cb1-31" aria-hidden="true" tabindex="-1"></a><span class="at">&gt; **Read the GitLab docs:** </span><span class="co">[</span><span class="ot">Migrate through a Git URL</span><span class="co">](https://docs.gitlab.com/user/import/third_party_systems/repo_by_url/)</span><span class="at">.</span></span>
+<span id="cb1-32"><a href="#cb1-32" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-33"><a href="#cb1-33" aria-hidden="true" tabindex="-1"></a><span class="fu">### Set Up Group Project Templates</span></span>
+<span id="cb1-34"><a href="#cb1-34" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-35"><a href="#cb1-35" aria-hidden="true" tabindex="-1"></a><span class="ss">1. </span>Create a subgroup for your templates (any name, e.g. <span class="in">`templates`</span>) and add the template projects to it (on GitLab, a project is a repository).</span>
+<span id="cb1-36"><a href="#cb1-36" aria-hidden="true" tabindex="-1"></a><span class="ss">2. </span>In the group's *Settings &gt; General &gt; Custom project templates*, select this subgroup (requires the *Owner* role).</span>
+<span id="cb1-37"><a href="#cb1-37" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-38"><a href="#cb1-38" aria-hidden="true" tabindex="-1"></a>Group members then find the templates under *New project &gt; Create from template &gt; Group*.</span>
+<span id="cb1-39"><a href="#cb1-39" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-40"><a href="#cb1-40" aria-hidden="true" tabindex="-1"></a>In template READMEs, write placeholders in square brackets (<span class="in">`[projectname]`</span>): GitLab hides text in angle brackets.</span>
+<span id="cb1-41"><a href="#cb1-41" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-42"><a href="#cb1-42" aria-hidden="true" tabindex="-1"></a><span class="at">&gt; **Read the GitLab docs:** </span><span class="co">[</span><span class="ot">Custom project templates for groups</span><span class="co">](https://docs.gitlab.com/user/group/custom_project_templates/)</span><span class="at">.</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></div>
 </div></div></div></div></div>
 </div> <!-- /content -->
 <footer class="footer">
