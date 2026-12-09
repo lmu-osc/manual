@@ -176,9 +176,9 @@ To connect your GitHub repository to Zenodo, an OSC staff member with ownership 
 Once the connection is active, follow these steps to generate a DOI:
 
 1.  **Update `CITATION.cff`** — make sure the version number in `CITATION.cff` matches the release tag you plan to use
-2.  **Create a new release** on GitHub — go to your repository’s **Releases** page, click **“Draft a new release”**, set a version tag (e.g., `v0.1.0`), add release notes, and publish
+2.  **Create a new release** on GitHub — go to your repository’s **Releases** page, click **“Draft a new release”**, set a version tag and release title with the version’s name (e.g., `v0.1.0`), add release notes, and publish
 3.  **Wait for Zenodo** — within a few minutes, Zenodo will automatically create a new record and assign a DOI
-4.  **Add the DOI back into your project** — once generated, add it to `CITATION.cff` and to the `citation:` block in `about.qmd` so it appears on the site
+4.  **Add the DOI back into your project** — once generated, add it to `CITATION.cff` and to the `citation:` block in `about.qmd` so it appears on the site. In addition, add the Zenodo badge of the DOI to the README.md (click on the Zenodo badge and copy the markdown code looking like this back to the README: `[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.xxx.svg)](https://doi.org/10.5281/zenodo.xxx)`)
 
 > **NOTE:**
 >

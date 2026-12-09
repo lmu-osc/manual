@@ -1145,9 +1145,9 @@ Important
 <p>Once the connection is active, follow these steps to generate a DOI:</p>
 <ol type="1">
 <li><strong>Update <code>CITATION.cff</code></strong> — make sure the version number in <code>CITATION.cff</code> matches the release tag you plan to use</li>
-<li><strong>Create a new release</strong> on GitHub — go to your repository’s <strong>Releases</strong> page, click <strong>“Draft a new release”</strong>, set a version tag (e.g., <code>v0.1.0</code>), add release notes, and publish</li>
+<li><strong>Create a new release</strong> on GitHub — go to your repository’s <strong>Releases</strong> page, click <strong>“Draft a new release”</strong>, set a version tag and release title with the version’s name (e.g., <code>v0.1.0</code>), add release notes, and publish</li>
 <li><strong>Wait for Zenodo</strong> — within a few minutes, Zenodo will automatically create a new record and assign a DOI</li>
-<li><strong>Add the DOI back into your project</strong> — once generated, add it to <code>CITATION.cff</code> and to the <code>citation:</code> block in <code>about.qmd</code> so it appears on the site</li>
+<li><strong>Add the DOI back into your project</strong> — once generated, add it to <code>CITATION.cff</code> and to the <code>citation:</code> block in <code>about.qmd</code> so it appears on the site. In addition, add the Zenodo badge of the DOI to the README.md (click on the Zenodo badge and copy the markdown code looking like this back to the README: <code>[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.xxx.svg)](https://doi.org/10.5281/zenodo.xxx)</code>)</li>
 </ol>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -1970,9 +1970,9 @@ Note
 <span id="cb4-174"><a href="#cb4-174" aria-hidden="true" tabindex="-1"></a>Once the connection is active, follow these steps to generate a DOI:</span>
 <span id="cb4-175"><a href="#cb4-175" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb4-176"><a href="#cb4-176" aria-hidden="true" tabindex="-1"></a><span class="ss">1. </span>**Update `CITATION.cff`** — make sure the version number in <span class="in">`CITATION.cff`</span> matches the release tag you plan to use</span>
-<span id="cb4-177"><a href="#cb4-177" aria-hidden="true" tabindex="-1"></a><span class="ss">2. </span>**Create a new release** on GitHub — go to your repository's **Releases** page, click **"Draft a new release"**, set a version tag (e.g., <span class="in">`v0.1.0`</span>), add release notes, and publish</span>
+<span id="cb4-177"><a href="#cb4-177" aria-hidden="true" tabindex="-1"></a><span class="ss">2. </span>**Create a new release** on GitHub — go to your repository's **Releases** page, click **"Draft a new release"**, set a version tag and release title with the version's name (e.g., <span class="in">`v0.1.0`</span>), add release notes, and publish</span>
 <span id="cb4-178"><a href="#cb4-178" aria-hidden="true" tabindex="-1"></a><span class="ss">3. </span>**Wait for Zenodo** — within a few minutes, Zenodo will automatically create a new record and assign a DOI</span>
-<span id="cb4-179"><a href="#cb4-179" aria-hidden="true" tabindex="-1"></a><span class="ss">4. </span>**Add the DOI back into your project** — once generated, add it to <span class="in">`CITATION.cff`</span> and to the <span class="in">`citation:`</span> block in <span class="in">`about.qmd`</span> so it appears on the site</span>
+<span id="cb4-179"><a href="#cb4-179" aria-hidden="true" tabindex="-1"></a><span class="ss">4. </span>**Add the DOI back into your project** — once generated, add it to <span class="in">`CITATION.cff`</span> and to the <span class="in">`citation:`</span> block in <span class="in">`about.qmd`</span> so it appears on the site. In addition, add the Zenodo badge of the DOI to the README.md (click on the Zenodo badge and copy the markdown code looking like this back to the README: <span class="in">`[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.xxx.svg)](https://doi.org/10.5281/zenodo.xxx)`</span>)</span>
 <span id="cb4-180"><a href="#cb4-180" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb4-181"><a href="#cb4-181" aria-hidden="true" tabindex="-1"></a>::: {.callout-note}</span>
 <span id="cb4-182"><a href="#cb4-182" aria-hidden="true" tabindex="-1"></a>While we recommend keeping the <span class="in">`CITATION.cff`</span> version number and the release tag in sync, this is not strictly required for the DOI to be generated. Zenodo will create a DOI regardless, but matching the numbers avoids confusion for anyone citing your work.</span>
