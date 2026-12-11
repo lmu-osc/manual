@@ -48,32 +48,21 @@ More information and training material: [Digitalization of the Business Travel P
 The following bullet points outline the documents required for reimbursement of business travel by OSC staff.
 
 ::: {.callout-important}
-- Retroactive payments are **not possible via travelLMU**.
-- It is **mandatory to submit the receipts & comparison offers** for all travels with reimbursement.
-- If you **waive the reimbursement option in travelLMU**, you will **NOT be able to switch** to the “with reimbursement” option later during the settlement process!
-:::
-
-::: {.callout-caution}
 - User **data must not be shared**. If administrative offices fill out the application on behalf of the traveler, the following option must be selected: *“I am submitting this travel request on behalf of someone else. I have the appropriate power of attorney.”*
-- For reimbursement purposes, **only the amounts entered in the form are considered**; not all uploaded receipts are taken into account. 
+- Retroactive payments are **not possible via travelLMU**.
+- It is **mandatory to submit all relevant receipts, proofs of payment & comparison offers** for all travels with reimbursement.
+    - For reimbursement purposes, **only the amounts entered in the form are considered**; not all uploaded receipts are taken into account. 
     - *Example: If the amount for taxi fare was not entered under “Travel Expenses,” that amount will not be reimbursed, even if a taxi receipt was uploaded as proof.*
+- If you **waive the reimbursement option in travelLMU**, you will **NOT be able to switch** to the “with reimbursement” option later during the settlement process!
+
 :::
 
 ::: {.callout-note title="Who has access to the receipts?" collapse="true"}
-- Only travellers and the travel expense account can access the receipts as for now
-- The roles in the tool neither include the office management nor the secretary
-    - You can include them into the process, if it is regulated internally within the chair that the supervisor forwards the process in the tool to the chair assistant as the 'authorized manager'
-- The secretary then enters the AOST and gives the process back to the supervisor so that they can either pass the business trip to the travel expense office in a personal union as the official person in charge of management or appoint an official person in charge of management (e.g., project manager / project admin)
+- **Only travellers and the travel expense account** can access the receipts as for now.
+- You can **include the office management or the secretary** into the process, if it is regulated internally within the chair that the supervisor forwards the process in the tool to the chair assistant as the 'authorized manager'.
+- The secretary then enters the AOST and gives the process back to the supervisor so that they can either pass the business trip to the travel expense office in a personal union as the official person in charge of management or appoint an official person in charge of management (e.g., project manager / project admin).
 ::: 
-
-
-## Required Documents
-
-For reimbursement of business travel, complete and submit:
-
-- **Muster 70**
-- **Muster 71**
-- all relevant **receipts and proof of payment**
+ 
 
 # Comparative Calculation
 
