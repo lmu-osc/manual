@@ -47,6 +47,12 @@ to : <it-servicedesk@lmu.de>
 
 cc: HiWi, Malika
 
+<button class="btn btn-primary copy-email" data-email="email-lmu-email">
+  <i class="bi bi-clipboard"></i> Copy email
+</button>
+
+::: {#email-lmu-email}
+
 Dear IT service desk
 
 My new research assistant XX requires / I require a \@lmu.de email to be able to organize large Webinars with Zoom pro and be added as cohost to our events.
@@ -54,6 +60,7 @@ My new research assistant XX requires / I require a \@lmu.de email to be able to
 Could you please create their/my email / activate their/my Zoom pro account?
 
 Name, Campus email, LRZ SSO.
+:::
 :::
 
 You can access your mailbox via <https://xmail.mwn.de>. **Note that this email will now be the one used by Exchange in services such as LSF and Moodle.**
