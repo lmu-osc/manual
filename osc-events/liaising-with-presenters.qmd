@@ -14,6 +14,12 @@ Often, we invite external instructors and lecturers to be part of our events. Th
 
 *Disclaimer: this is a mixture of several emails to give you a clear idea of what needs to be included - carefully pick and choose the appropriate sentences.*
 
+<button class="btn btn-primary copy-email" data-email="email-initial">
+  <i class="bi bi-clipboard"></i> Copy email
+</button>
+
+::: {#email-initial}
+
 Dear Prof Dr *X*
 
 My name is Malika, I am the coordinator of the LMU Open Science Center *(if they know Felix, add the following: "...whose managing director is Felix Schönbrodt")*.
@@ -36,6 +42,7 @@ I would be grateful if you would let me know either way before *XXtwo weeks late
 
 Thanks and best wishes
 Malika 
+:::
 
 ## Elements of Subsequent Emails
 
