@@ -41,8 +41,9 @@ author:
 
 
 ## Contributors
-
 Former research assistants Gracia Prüm, Dejana Damjanovic, and Martin Wiehr contributed to writing earlier documentation forming the basis of some of the chapter describing typical HiWi tasks.
+Sara Lil Middleton, and Sarah von Grebmer zu Wolfsthurn contributed to this manual by documenting key procedures to pass on knowledge and support efficient workflows for staff.
+Vanshika Gautam and Chiara Wackermann editing the manual currently.
 
 ## Licenses
 
