@@ -56,6 +56,13 @@ The following examples can be adapted depending on the event, language, and avai
 ::: {.panel-tabset}
 
 ## German Wrap-Up Email Example 1
+<button class="btn btn-primary copy-email" data-email="email-german1">
+  <i class="bi bi-clipboard"></i> Copy email
+</button>
+
+::: {#email-german1}
+
+
 Liebe Teilnehmerinnen und Teilnehmer des Workshops „XX“,
 
 vielen Dank für Ihr Interesse und Ihre Teilnahme! 
@@ -77,9 +84,15 @@ Besuchen Sie unser Website: [https://www.osc.lmu.de/](https://www.osc.lmu.de/) u
 
 Herzliche Grüße,
 *Name*
-
+:::
 
 ## German Wrap-Up Email Example 2
+<button class="btn btn-primary copy-email" data-email="email-german2">
+  <i class="bi bi-clipboard"></i> Copy email
+</button>
+
+::: {#email-german2}
+
 
 Liebe Teilnehmerinnen und Teilnehmer von „XX“,
 
@@ -105,8 +118,15 @@ Als LMU-Angehörige können Sie sich auch aktiv an unseren Aktivitäten beteilig
 
 Viele Grüße,  
 *Name*
+:::
 
 ## English Wrap-Up Email Example
+<button class="btn btn-primary copy-email" data-email="email-english">
+  <i class="bi bi-clipboard"></i> Copy email
+</button>
+
+::: {#email-english}
+
 
 Dear attendees of the „XX“ workshop,
 
@@ -130,8 +150,16 @@ Visit our website: [https://www.osc.lmu.de/](https://www.osc.lmu.de/) and partic
 Best wishes,
 
 *Name*
+:::
 
 ## Carpentry workshop Wrap-Up Email
+
+<button class="btn btn-primary copy-email" data-email="email-carpentry-workshop">
+  <i class="bi bi-clipboard"></i> Copy email
+</button>
+
+::: {#email-carpentry-workshop}
+
 
 Subject: Certificate of Participation Software Carpentry
 
@@ -160,6 +188,7 @@ To receive announcements of future workshops and symposia organised by the LMU O
 Best wishes,
 
 *Name*
+:::
 :::
 
 
