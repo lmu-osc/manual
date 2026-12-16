@@ -161,11 +161,25 @@ Following this folder structure helps keep the image library organised and simpl
 
 ## Sending the newsletter
 
-To test the email formatting, spot final mistakes, send a test email to yourself:
+To check the email formatting and spot final mistakes, send a test email to yourself first:
+
+1. In the RGE editor, click **Send Test** option in the top menu/actions bar.
+2. Enter your email address and click **Send**.
+3. Check your inbox (and spam folder) to review the layout and test all hyperlinks.
 
 ![](images/send-test-email.png)
 
-When a final version is ready to be sent out to our community mailing list, send a test email to Malika. She will then forwarded it to the list.
+When the final version is ready to be sent to the community mailing list, **do not** use the test email function to send it (as forwarded test emails risk being flagged as spam). Instead, export the newsletter as an Outlook template:
+
+1. Click **Export** in ReallyGoodEmails and select the **Outlook classic desktop** option.
+2. Open the downloaded file, which will launch as a draft email in Outlook.
+3. Manually re-insert the images into the draft email where needed.
+4. Review the layout carefully before sending to the mailing list.
+
+::: {.callout-warning}
+## Known Image Issues in Outlook
+When opening the exported file in Outlook, images may fail to display or lose their formatting. Always check every image placeholder in the draft and adjust sizing or alignment manually after reinserting them.
+:::
 
 ## Posting the newsletter on the OSC website
 
