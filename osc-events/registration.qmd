@@ -502,7 +502,7 @@ Go to:
 - [ ] Return to the Dashboard.
 - [ ] Go to **Test mode** and click **Disable test mode**.
 - [ ] Delete all fake tickets.
-- [ ] check in with Malika: she will usually test again, give feedback, or approve the event to go online.
+- [ ] Check in with Malika: she will usually test again, give feedback, or approve the event to go online.
 
 ::: callout-important
 Do NOT test the system without enabling the test mode (which can still be activated if the shop is live). We cannot delete test tickets that were created as real tickets and this affects our statistics.
