@@ -326,12 +326,12 @@ If copied from another event, usually nothing needs to be changed here.
 
 Typical ticket types include:
 
-- Online ticket – member of an LMU unit sponsoring the OSC
-- Online ticket – LMU member
-- Online ticket – non-LMU member
-- In-person ticket – member of an LMU unit sponsoring the OSC
-- In-person ticket – LMU member
-- In-person ticket – non-LMU member
+- Online ticket – Member of an LMU unit sponsoring the OSC
+- Online ticket – LMU Member
+- Online ticket – Non-LMU Member
+- In-person ticket – Member of an LMU unit sponsoring the OSC
+- In-person ticket – LMU Member
+- In-person ticket – Non-LMU Member
 
 ### General Product Settings
 
