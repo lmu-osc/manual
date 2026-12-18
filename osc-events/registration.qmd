@@ -26,27 +26,39 @@ A useful starting point is to **clone an existing event** and then update the re
 
 In Pretix, you clone an event during the new event creation flow rather than from inside the existing event's settings (see Step 3). If copied from another event, most settings can remain unchanged. On the home screen click on "Create a new event" and fill in the information as stated below:
 
++---------------+---------------------------------------------------------+
 | Field         | Recommendation                                          |
-|---------------|---------------------------------------------------------|
++===============+=========================================================+
 | Organizer     | LMU Open Science Center                                 |
++---------------+---------------------------------------------------------+
 | Event Type    | Singular event or non-event shop                        |
++---------------+---------------------------------------------------------+
 | Use Languages | Usually German and English, unless otherwise specified. |
++---------------+---------------------------------------------------------+
 
 ### General Information (Step 2)
 
-| Setting | Recommendation |
-|----|----|
-| Event name | As specified by Malika in the Issue |
-| Short form | **Change this**, as it appears in the event URL. Enter a short, meaningful URL slug based on your event name (e.g., `summer-school-2026`). Choose carefully—this becomes part of your event link and cannot be changed later. |
-| Event start time | As mentioned in the event issue |
-| Event currency | Let it be EUR, OSC events are free. Check: I do not want to specify taxes now. |
-| Default Language | English (unless stated otherwise/the event is in German) |
++------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Setting          | Recommendation                                                                                                                                                                                                                |
++==================+===============================================================================================================================================================================================================================+
+| Event name       | As specified by Malika in the Issue                                                                                                                                                                                           |
++------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Short form       | **Change this**, as it appears in the event URL. Enter a short, meaningful URL slug based on your event name (e.g., `summer-school-2026`). Choose carefully—this becomes part of your event link and cannot be changed later. |
++------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Event start time | As mentioned in the event issue                                                                                                                                                                                               |
++------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Event currency   | Let it be EUR, OSC events are free. Check: I do not want to specify taxes now.                                                                                                                                                |
++------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Default Language | English (unless stated otherwise/the event is in German)                                                                                                                                                                      |
++------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 
 ### Cloning from Existing Event (Step 3)
 
-| Section | What to include |
-|----|----|
++-------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Section                 | What to include                                                                                                                                       |
++=========================+=======================================================================================================================================================+
 | Copy Configuration from | Make sure to clone an event that matches your current event setup (in-person, language etc.) as this ensures that most settings will remain the same. |
++-------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------+
 
 Now that the event is created you can specify more settings in the "Settings" drop down on the left.
 
@@ -54,12 +66,17 @@ Now that the event is created you can specify more settings in the "Settings" dr
 
 ### Basics
 
-| Field | Recommendation |
-|----|----|
-| Event name | Already specified. Only fill the German name if the event is held in German. |
-| Domain | Same as organizer account |
-| Contact address | Use the official OSC email address as the event organizer contact: `osc@lmu.de` |
-| Imprint URL | <https://www.osc.lmu.de/footer/imprint.html> (make sure to check if this link is updated and working when cloning from an old event) |
++-----------------+--------------------------------------------------------------------------------------------------------------------------------------+
+| Field           | Recommendation                                                                                                                       |
++=================+======================================================================================================================================+
+| Event name      | Already specified. Only fill the German name if the event is held in German.                                                         |
++-----------------+--------------------------------------------------------------------------------------------------------------------------------------+
+| Domain          | Same as organizer account                                                                                                            |
++-----------------+--------------------------------------------------------------------------------------------------------------------------------------+
+| Contact address | Use the official OSC email address as the event organizer contact: `osc@lmu.de`                                                      |
++-----------------+--------------------------------------------------------------------------------------------------------------------------------------+
+| Imprint URL     | <https://www.osc.lmu.de/footer/imprint.html> (make sure to check if this link is updated and working when cloning from an old event) |
++-----------------+--------------------------------------------------------------------------------------------------------------------------------------+
 
 ### Localization
 
@@ -76,14 +93,21 @@ Usually remains unchanged if copied from another event.
 
 Usually remains unchanged if copied from another event.
 
-| Field | Recommendation |
-|----|----|
-| Email | Ask for the order email address twice. |
-| Phone number | Do not ask. |
-| Attendee names | Ask and require input. |
-| Ask for email addresses per ticket | Do not ask |
-| Ask for company per ticket | Do not ask |
-| Ask for postal addresses per ticket | Do not ask |
++-------------------------------------+----------------------------------------+
+| Field                               | Recommendation                         |
++=====================================+========================================+
+| Email                               | Ask for the order email address twice. |
++-------------------------------------+----------------------------------------+
+| Phone number                        | Do not ask.                            |
++-------------------------------------+----------------------------------------+
+| Attendee names                      | Ask and require input.                 |
++-------------------------------------+----------------------------------------+
+| Ask for email addresses per ticket  | Do not ask                             |
++-------------------------------------+----------------------------------------+
+| Ask for company per ticket          | Do not ask                             |
++-------------------------------------+----------------------------------------+
+| Ask for postal addresses per ticket | Do not ask                             |
++-------------------------------------+----------------------------------------+
 
 ### Texts
 
@@ -91,13 +115,19 @@ Usually, we do **not** use presale text, voucher text, or confirmation text.
 
 The **Frontpage Text** must be changed and should include:
 
-| Section | What to include |
-|----|----|
-| Instructors | Names and affiliations of instructors. |
-| Abstract | Short description of the event. |
-| Target audience | Who the event is intended for. |
-| Prerequisites | Required prior knowledge, accounts, or software. |
-| Logistics | Whether the event is online, in person, or hybrid; include room or Zoom details where appropriate. |
++-----------------+----------------------------------------------------------------------------------------------------+
+| Section         | What to include                                                                                    |
++=================+====================================================================================================+
+| Instructors     | Names and affiliations of instructors.                                                             |
++-----------------+----------------------------------------------------------------------------------------------------+
+| Abstract        | Short description of the event.                                                                    |
++-----------------+----------------------------------------------------------------------------------------------------+
+| Target audience | Who the event is intended for.                                                                     |
++-----------------+----------------------------------------------------------------------------------------------------+
+| Prerequisites   | Required prior knowledge, accounts, or software.                                                   |
++-----------------+----------------------------------------------------------------------------------------------------+
+| Logistics       | Whether the event is online, in person, or hybrid; include room or Zoom details where appropriate. |
++-----------------+----------------------------------------------------------------------------------------------------+
 
 ::: {.callout-note collapse="true" icon="false"}
 ## Example Frontpage Text
@@ -115,22 +145,20 @@ To participate in the hands-on sessions, please create an account for DataWiz if
 *Logistics*: This event will be held online.
 :::
 
-## Event Appearance and Display
-
 ### Shop Design
 
-+---------+---------------------------------------------------------------------------------------------------------------------------------------------------+
-| Setting | Recommendation                                                                                                                                    |
-+=========+===================================================================================================================================================+
-| Logo    | Always use the OSC logo.                                                                                                                          |
-+---------+---------------------------------------------------------------------------------------------------------------------------------------------------+
-| Colors  | Usually preconfigured by Malika and remains unchanged if copied from another event, but can be changed in the organization settings if necessary. |
-|         |                                                                                                                                                   |
-|         | Primary color: #8e44b3\                                                                                                                           |
-|         | Accent color for success: #50a167\                                                                                                                |
-|         | Accent color for errors: #c44f4f\                                                                                                                 |
-|         | Page background color: #f5f5f5                                                                                                                    |
-+---------+---------------------------------------------------------------------------------------------------------------------------------------------------+
++----------+---------------------------------------------------------------------------------------------------------------------------------------------------+
+| Setting  | Recommendation                                                                                                                                    |
++==========+===================================================================================================================================================+
+| Logo     | Always use the OSC logo.                                                                                                                          |
++----------+---------------------------------------------------------------------------------------------------------------------------------------------------+
+| Colors   | Usually preconfigured by Malika and remains unchanged if copied from another event, but can be changed in the organization settings if necessary. |
+|          |                                                                                                                                                   |
+|          | Primary color: #8e44b3\                                                                                                                           |
+|          | Accent color for success: #50a167\                                                                                                                |
+|          | Accent color for errors: #c44f4f\                                                                                                                 |
+|          | Page background color: #f5f5f5                                                                                                                    |
++----------+---------------------------------------------------------------------------------------------------------------------------------------------------+
 
 ### Timeline
 
@@ -145,27 +173,39 @@ To participate in the hands-on sessions, please create an account for DataWiz if
 
 Show all information except the following:
 
-| Hide | Recommendation |
-|----|----|
-| Show number of tickets left | Usually no, unless specifically needed for the event. |
-| Show variations of a product expanded by default | No |
-| Hide all products that are sold out | No |
-| Show number of check-ins to customer | No |
++--------------------------------------------------+-------------------------------------------------------+
+| Hide                                             | Recommendation                                        |
++==================================================+=======================================================+
+| Show number of tickets left                      | Usually no, unless specifically needed for the event. |
++--------------------------------------------------+-------------------------------------------------------+
+| Show variations of a product expanded by default | No                                                    |
++--------------------------------------------------+-------------------------------------------------------+
+| Hide all products that are sold out              | No                                                    |
++--------------------------------------------------+-------------------------------------------------------+
+| Show number of check-ins to customer             | No                                                    |
++--------------------------------------------------+-------------------------------------------------------+
 
 ### Cart
 
-| Setting | Recommendation |
-|----|----|
-| Reservation period | 30 |
-| Maximum number of items per order | Usually set to **1**, unless otherwise specified. |
-| Directly redirect to check-out after a product has been added to the cart. | Yes |
++----------------------------------------------------------------------------+---------------------------------------------------+
+| Setting                                                                    | Recommendation                                    |
++============================================================================+===================================================+
+| Reservation period                                                         | 30                                                |
++----------------------------------------------------------------------------+---------------------------------------------------+
+| Maximum number of items per order                                          | Usually set to **1**, unless otherwise specified. |
++----------------------------------------------------------------------------+---------------------------------------------------+
+| Directly redirect to check-out after a product has been added to the cart. | Yes                                               |
++----------------------------------------------------------------------------+---------------------------------------------------+
 
 ### Waiting List
 
++------------------------------------+-----------------------------------+
 | Setting                            | Recommendation                    |
-|------------------------------------|-----------------------------------|
++====================================+===================================+
 | Enable waiting list                | Yes                               |
++------------------------------------+-----------------------------------+
 | Automatic waiting list assignments | No. Malika will do this manually. |
++------------------------------------+-----------------------------------+
 
 ## Payments Settings
 
@@ -177,12 +217,17 @@ If copied from another event, usually nothing needs to be changed here.
 
 ## Tickets
 
-| Setting | Recommendation |
-|----|----|
-| Automatic waiting list assignments | No. Malika will do this manually. |
-| PDF output | Keep active, even if no PDF ticket is sent in the end, as disabling it can cause problems later. |
-| Ticket code generator | Random (default, works with all pretix apps) |
-| Length of ticket codes | 32 |
++------------------------------------+--------------------------------------------------------------------------------------------------+
+| Setting                            | Recommendation                                                                                   |
++====================================+==================================================================================================+
+| Automatic waiting list assignments | No. Malika will do this manually.                                                                |
++------------------------------------+--------------------------------------------------------------------------------------------------+
+| PDF output                         | Keep active, even if no PDF ticket is sent in the end, as disabling it can cause problems later. |
++------------------------------------+--------------------------------------------------------------------------------------------------+
+| Ticket code generator              | Random (default, works with all pretix apps)                                                     |
++------------------------------------+--------------------------------------------------------------------------------------------------+
+| Length of ticket codes             | 32                                                                                               |
++------------------------------------+--------------------------------------------------------------------------------------------------+
 
 ### Features
 
@@ -195,32 +240,31 @@ If copied from another event, usually nothing needs to be changed here.
 
 Not needed, as all bookings are handled through Pretix.
 
-### Tickets
-
-Usually, nothing needs to be changed here. We generally use the system standard.
-
-| Setting      | Recommendation |
-|--------------|----------------|
-| Confirmation | Required       |
-| PDF ticket   | Not sent       |
-
 ## E-Mail Settings
 
 ### General
 
-| Setting | Recommendation |
-|----|----|
-| Subject prefix | **Change this** depending on the event, e.g. “OSC workshop”. |
-| Attach ticket files | No, because we do not send PDFs as tickets. |
-| Sender name, signature, and BCC | Usually leave empty unless specified otherwise. Malika’s email will still be indicated. |
-| Sales channels for checkout emails | Online shop |
++------------------------------------+-----------------------------------------------------------------------------------------+
+| Setting                            | Recommendation                                                                          |
++====================================+=========================================================================================+
+| Subject prefix                     | **Change this** depending on the event, e.g. “OSC workshop”.                            |
++------------------------------------+-----------------------------------------------------------------------------------------+
+| Attach ticket files                | No, because we do not send PDFs as tickets.                                             |
++------------------------------------+-----------------------------------------------------------------------------------------+
+| Sender name, signature, and BCC    | Usually leave empty unless specified otherwise. Malika’s email will still be indicated. |
++------------------------------------+-----------------------------------------------------------------------------------------+
+| Sales channels for checkout emails | Online shop                                                                             |
++------------------------------------+-----------------------------------------------------------------------------------------+
 
 ### Calendar Invites
 
-| Setting | Recommendation |
-|----|----|
-| Attach calendar files | Only attach calendar files if the spot/payment is confirmed. |
-| Event description | **Change the text** according to the event and check whether it includes the correct Zoom link or address. |
++-----------------------+------------------------------------------------------------------------------------------------------------+
+| Setting               | Recommendation                                                                                             |
++=======================+============================================================================================================+
+| Attach calendar files | Only attach calendar files if the spot/payment is confirmed.                                               |
++-----------------------+------------------------------------------------------------------------------------------------------------+
+| Event description     | **Change the text** according to the event and check whether it includes the correct Zoom link or address. |
++-----------------------+------------------------------------------------------------------------------------------------------------+
 
 The calendar invite text should make clear that participants can only join if their order was confirmed or approved. Given our tickets are free, the calender invitation is automatically sent out, but in some cases we have limited seats in person and unlimited seat online, but only one calendar invitation for all ticket types can be sent so we sometimes need to specify that they can only join in person if that in person seat was approved.
 
@@ -335,12 +379,17 @@ Typical ticket types include:
 
 ### General Product Settings
 
++-----------------+--------------------------------------------------------+
 | Setting         | Recommendation                                         |
-|-----------------|--------------------------------------------------------|
++=================+========================================================+
 | Active          | Yes                                                    |
++-----------------+--------------------------------------------------------+
 | Item name       | Use a concise ticket name, such as the examples above. |
++-----------------+--------------------------------------------------------+
 | Product type    | Always use an **Admission** product for all groups.    |
++-----------------+--------------------------------------------------------+
 | Personalization | Personalized ticket                                    |
++-----------------+--------------------------------------------------------+
 
 ### Price
 
@@ -364,9 +413,11 @@ Add-ons are not needed for OSC events.
 
 ### Additional Settings
 
-| Setting | Recommendation |
-|----|----|
++-----------------------------+------------------------------------------------------------------------------------------+
+| Setting                     | Recommendation                                                                           |
++=============================+==========================================================================================+
 | Show number of tickets left | Depends on the event. Default is not shown, but this may be manually adjusted by Malika. |
++-----------------------------+------------------------------------------------------------------------------------------+
 
 ::: callout-tip
 ## Tip for Showing the Number of Tickets
@@ -378,11 +429,15 @@ If many tickets are left, do not show the number. If only a few tickets are left
 
 Quotas define how many tickets of each type are available.
 
-| Task | Notes |
-|----|----|
-| Name | Add ticket types such as in-person and online. |
-| Total Capacity | Confirmed by Malika |
++---------------------------------+--------------------------------------------------------------------------------------------------------+
+| Task                            | Notes                                                                                                  |
++=================================+========================================================================================================+
+| Name                            | Add ticket types such as in-person and online.                                                         |
++---------------------------------+--------------------------------------------------------------------------------------------------------+
+| Total Capacity                  | Confirmed by Malika                                                                                    |
++---------------------------------+--------------------------------------------------------------------------------------------------------+
 | Hide tickets or add information | Use this when some ticket types should not be visible or need extra information, e.g. non-LMU tickets. |
++---------------------------------+--------------------------------------------------------------------------------------------------------+
 
 For some events, non-LMU tickets are initially set as “to be approved” with their own unlimited quota. Malika may then approve selected registrations, such as TUM or Munich-based participants, and manually adjust the LMU quota. Two to three days before the event, the LMU and non-LMU quotas may be merged.
 
@@ -401,7 +456,7 @@ Copy the general questions from the previous event if you cloned an event type.
 | What faculty are you from?      | List            | Everyone   |
 | Please specify                  | Text            | Everyone   |
 
-If you are creating a new kind of event from scratch and need to recreate the questions, the lists are in the callout box below.
+If you are creating a new kind of event from scratch and need to recreate the questions, the lists are in the callout box below. Also make sure to ask instructor/organizer whether they need additional question to know more about their audience.
 
 ::: {.callout-note collapse="true" icon="false"}
 ## Organisations and Faculty lists
