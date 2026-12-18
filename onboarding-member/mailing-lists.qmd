@@ -34,6 +34,12 @@ In the old mailing list system, we use to have custom welcome messages, some inc
 
 ## Community 
 
+<button class="btn btn-primary copy-email" data-email="email-community">
+  <i class="bi bi-clipboard"></i> Copy email
+</button>
+
+::: {#email-community}
+
 Dear new OSC community member
 
 Please take 5 min to fill out this onboarding survey to let us know your preferred mode of participation and type of activities:
@@ -61,8 +67,15 @@ Best wishes
 
 Malika, OSC coordinator
 
+:::
 
 ## Members
+
+<button class="btn btn-primary copy-email" data-email="email-members">
+  <i class="bi bi-clipboard"></i> Copy email
+</button>
+
+::: {#email-members}
 
 Dear new OSC member
 
@@ -71,7 +84,15 @@ This is a mailing list for us to send you specific announcements (e.g. invitatio
 Best wishes
 Malika, OSC coordinator
 
+:::
+
 ## Fellows 
+
+<button class="btn btn-primary copy-email" data-email="email-fellows">
+  <i class="bi bi-clipboard"></i> Copy email
+</button>
+
+::: {#email-fellows}
 
 Dear new OSC Fellow
 
@@ -80,7 +101,15 @@ This is a mailing list for all fellows to exchange opportunities or requests. If
 Best wishes
 Malika, OSC coordinator
 
+:::
+
 ## Carpentry instructor
+
+<button class="btn btn-primary copy-email" data-email="email-carpenters">
+  <i class="bi bi-clipboard"></i> Copy email
+</button>
+
+::: {#email-carpenters}
 Dear new Carpentry Instructor 
 
 This is a mailing list for all Carpentries instructors in Munich to exchange opportunities or requests. If in doubt, you can email me with the text you would like to circulate at malika.ihle@lmu.de 
@@ -88,4 +117,5 @@ This is a mailing list for all Carpentries instructors in Munich to exchange opp
 Best wishes
 Malika, OSC coordinator
 
+:::
 :::
