@@ -22,24 +22,68 @@ A useful starting point is to **clone an existing event** and then update the re
 
 ## Event Setup
 
-### Create a New Event
+### Create a New Event (Step 1)
 
-| Field | Recommendation |
-|----|----|
-| Basics | If copied from another event, most settings can remain unchanged. |
-| Short form | **Change this**, as it appears in the event URL. |
-| Contact address | Use the official OSC email address as the event organizer contact: `osc@lmu.de` |
-| Imprint URL | Use the OSC imprint page shown at the bottom of the ticket page. |
+In Pretix, you clone an event during the new event creation flow rather than from inside the existing event’s settings (see Step 3). If copied from another event, most settings can remain unchanged. On the home screen click on “Create a new event” and fill in the information as stated below:
 
-### General Settings
+| Field         | Recommendation                                          |
+|---------------|---------------------------------------------------------|
+| Organizer     | LMU Open Science Center                                 |
+| Event Type    | Singular event or non-event shop                        |
+| Use Languages | Usually German and English, unless otherwise specified. |
+
+### General Information (Step 2)
 
 | Setting | Recommendation |
 |----|----|
-| Available languages | Usually German and English, unless otherwise specified. |
-| Customer and attendee information | Usually remains unchanged if copied from another event. |
-| Email address | Ask twice. |
-| Phone number | Do not ask. |
-| Attendee names | Ask by default. |
+| Event name | As specified by Malika in the Issue |
+| Short form | **Change this**, as it appears in the event URL. Enter a short, meaningful URL slug based on your event name (e.g., `summer-school-2026`). Choose carefully—this becomes part of your event link and cannot be changed later. |
+| Event start time | As mentioned in the event issue |
+| Event currency | Let it be EUR, OSC events are free. Check: I do not want to specify taxes now. |
+| Default Language | English (unless stated otherwise/the event is in German) |
+
+### Cloning from Existing Event (Step 3)
+
+| Section | What to include |
+|----|----|
+| Copy Configuration from | Make sure to clone an event that matches your current event setup (in-person, language etc.) as this ensures that most settings will remain the same. |
+
+Now that the event is created you can specify more settings in the “Settings” drop down on the left.
+
+## General Settings
+
+### Basics
+
+| Field | Recommendation |
+|----|----|
+| Event name | Already specified. Only fill the German name if the event is held in German. |
+| Domain | Same as organizer account |
+| Contact address | Use the official OSC email address as the event organizer contact: `osc@lmu.de` |
+| Imprint URL | <https://www.osc.lmu.de/footer/imprint.html> (make sure to check if this link is updated and working when cloning from an old event) |
+
+### Localization
+
+Usually remains unchanged if copied from another event.
+
+| Field              | Recommendation  |
+|--------------------|-----------------|
+| Available Language | English, German |
+| Default Language   | English         |
+| Event Timezone     | UTC             |
+| Region             | Germany         |
+
+### Customer and attendee data
+
+Usually remains unchanged if copied from another event.
+
+| Field | Recommendation |  |
+|----|----|----|
+| Email | Ask for the order email address twice. |  |
+| Phone number | Do not ask. |  |
+| Attendee names | Ask and require input. |  |
+| Ask for email addresses per ticket | Do not ask. |  |
+| Ask for company per ticket | Do not ask. |  |
+| Ask for postal addresses per ticket | Do not ask. |  |
 
 ### Texts
 
@@ -69,62 +113,61 @@ The **Frontpage Text** must be changed and should include:
 >
 > *Logistics*: This event will be held online.
 
-## Event Appearance and Display
-
 ### Shop Design
 
-| Setting | Recommendation |
-|----|----|
-| Logo | Always use the OSC logo. |
-| Colors | Usually preconfigured by Malika, but can be changed in the organization settings if necessary. |
+[TABLE]
 
 ### Timeline
 
-| Setting                  | Recommendation         |
-|--------------------------|------------------------|
-| Start                    | Leave empty.           |
-| End                      | Set to the event date. |
-| Show number of check-ins | No                     |
-| Allow modifications      | No                     |
+| Setting                           | Recommendation         |
+|-----------------------------------|------------------------|
+| Start of presale                  | Leave empty.           |
+| End of presale                    | Set to the event date. |
+| Show items outside presale period | No                     |
+| Allow modifications               | No                     |
 
 ### Display
 
 Show all information except the following:
 
-| Hide               | Reason               |
-|--------------------|----------------------|
-| Price              | OSC events are free. |
-| Product variations | Not needed.          |
-
-Additional display settings:
-
-| Setting | Recommendation |
+| Hide | Recommendation |
 |----|----|
-| Hide sold-out products | No |
 | Show number of tickets left | Usually no, unless specifically needed for the event. |
+| Show variations of a product expanded by default | No |
+| Hide all products that are sold out | No |
+| Show number of check-ins to customer | No |
 
 ### Cart
 
 | Setting | Recommendation |
 |----|----|
-| Directly proceed to cart | Yes |
-| Maximum items per order | Usually set to **1**, unless otherwise specified. |
+| Reservation period | 30 |
+| Maximum number of items per order | Usually set to **1**, unless otherwise specified. |
+| Directly redirect to check-out after a product has been added to the cart. | Yes |
 
 ### Waiting List
 
-| Setting             | Recommendation |
-|---------------------|----------------|
-| Enable waiting list | Yes            |
+| Setting                            | Recommendation                    |
+|------------------------------------|-----------------------------------|
+| Enable waiting list                | Yes                               |
+| Automatic waiting list assignments | No. Malika will do this manually. |
 
-## Payments, Tickets, and Technical Settings
-
-### Payment, Tax Rules, and Invoicing
+## Payments Settings
 
 Nothing needs to be changed if the event is free.
 
-### Available Plugins
+## Plugins
 
 If copied from another event, usually nothing needs to be changed here.
+
+## Tickets
+
+| Setting | Recommendation |
+|----|----|
+| Automatic waiting list assignments | No. Malika will do this manually. |
+| PDF output | Keep active, even if no PDF ticket is sent in the end, as disabling it can cause problems later. |
+| Ticket code generator | Random (default, works with all pretix apps) |
+| Length of ticket codes | 32 |
 
 ### Features
 
@@ -133,28 +176,9 @@ If copied from another event, usually nothing needs to be changed here.
 | Emails     | Enabled |
 | Statistics | Enabled |
 
-### Payment
-
-Not needed for free events.
-
-### PDF Ticket
-
-| Setting | Recommendation |
-|----|----|
-| PDF ticket output | Keep active, even if no PDF ticket is sent in the end, as disabling it can cause problems later. |
-
 ### API
 
 Not needed, as all bookings are handled through Pretix.
-
-### Tickets
-
-Usually, nothing needs to be changed here. We generally use the system standard.
-
-| Setting      | Recommendation |
-|--------------|----------------|
-| Confirmation | Required       |
-| PDF ticket   | Not sent       |
 
 ## E-Mail Settings
 
@@ -165,6 +189,7 @@ Usually, nothing needs to be changed here. We generally use the system standard.
 | Subject prefix | **Change this** depending on the event, e.g. “OSC workshop”. |
 | Attach ticket files | No, because we do not send PDFs as tickets. |
 | Sender name, signature, and BCC | Usually leave empty unless specified otherwise. Malika’s email will still be indicated. |
+| Sales channels for checkout emails | Online shop |
 
 ### Calendar Invites
 
@@ -192,28 +217,40 @@ Use the simple design with logo.
 
 Add Zoom links to the free order email where appropriate. The exact emails that need to be changed depend on the type of event. For example, some events may require changes to the order approval process.
 
+There is no need to update paid order details.
+
 For free events, check and update the following emails:
 
-| Email Type                | Action |
-|---------------------------|--------|
-| Free order                | Update |
-| Resend link               | Update |
-| Order changed             | Update |
-| Waiting list notification | Update |
-| Order canceled            | Update |
-| Order approval            | Update |
+| Email Type                   | Action  |
+|------------------------------|---------|
+| Placed order                 | No need |
+| Paid order                   | No need |
+| Free order                   | Update  |
+| Resend link                  | Update  |
+| Order changed                | Update  |
+| Payment reminder             | No need |
+| Payment failed               | No need |
+| Waiting list notification    | Update  |
+| Order canceled               | Update  |
+| Order Custom mail            | Update  |
+| Invoice                      | No need |
+| Reminder to download tickets | No need |
+| Order approval process       | Update  |
 
 > **NOTE:**
 >
 > Hello,
 >
-> your order for X (event) was successful.
+> Thanks for reserving a seat in our {event name} on {date-and-time of event}.
 >
-> You can join in person in room FIXME in FIXME or on Zoom:\
-> FIXME
+> If you booked a seat in person, please join at {LOCATION ROOM RAUMFINDERLINK}.
 >
+> If you booked an online ticket, please join us on Zoom:\
+> ZOOMLINK.\
 > Meeting ID: FIXME\
 > Passcode: FIXME
+>
+> Please cancel your seat if you are no longer able to attend to allow someone on the waiting list to join.
 >
 > Best wishes,\
 > Malika
@@ -237,6 +274,14 @@ For free events, check and update the following emails:
 >
 > PS: You can change your order details and view the status of your order at {url}
 
+## Taxes
+
+Nothing needs to be changed if the event is free.
+
+## Invoice Settings
+
+Nothing needs to be changed if the event is free.
+
 ## Cancellation Settings
 
 ### Unpaid or Free Orders
@@ -247,22 +292,25 @@ Free orders can always be cancelled. Since current OSC events are free of charge
 
 This section controls which ticket types are available.
 
+If copied from another event, usually nothing needs to be changed here.
+
 Typical ticket types include:
 
-- Online ticket – member of an LMU unit sponsoring the OSC
-- Online ticket – LMU member
-- Online ticket – non-LMU member
-- In-person ticket – member of an LMU unit sponsoring the OSC
-- In-person ticket – LMU member
-- In-person ticket – non-LMU member
+- Online ticket – Member of an LMU unit sponsoring the OSC
+- Online ticket – LMU Member
+- Online ticket – Non-LMU Member
+- In-person ticket – Member of an LMU unit sponsoring the OSC
+- In-person ticket – LMU Member
+- In-person ticket – Non-LMU Member
 
 ### General Product Settings
 
-| Setting      | Recommendation                                         |
-|--------------|--------------------------------------------------------|
-| Active       | Yes                                                    |
-| Name         | Use a concise ticket name, such as the examples above. |
-| Product type | Always use an **Admission** product for all groups.    |
+| Setting         | Recommendation                                         |
+|-----------------|--------------------------------------------------------|
+| Active          | Yes                                                    |
+| Item name       | Use a concise ticket name, such as the examples above. |
+| Product type    | Always use an **Admission** product for all groups.    |
+| Personalization | Personalized ticket                                    |
 
 ### Price
 
@@ -272,12 +320,13 @@ Typical ticket types include:
 
 ### Availability
 
-| Setting                                  | Recommendation        |
-|------------------------------------------|-----------------------|
-| Waiting list                             | Depends on the event. |
-| Sale channel                             | Online shop           |
-| Allow product to be cancelled or changed | Yes                   |
-| Show waiting list for this ticket        | Yes                   |
+Change only the following settings
+
+| Setting                                 | Recommendation        |
+|-----------------------------------------|-----------------------|
+| Sell on all sales channels              | Yes                   |
+| Allow product to be canceled or changed | Yes                   |
+| Show waiting list for this ticket       | Depends on the event. |
 
 ### Add-ons
 
@@ -299,8 +348,8 @@ Quotas define how many tickets of each type are available.
 
 | Task | Notes |
 |----|----|
-| Add ticket types | Add ticket types such as in-person and online. |
-| Add ticket numbers | Set how many tickets are available. |
+| Name | Add ticket types such as in-person and online. |
+| Total Capacity | Confirmed by Malika |
 | Hide tickets or add information | Use this when some ticket types should not be visible or need extra information, e.g. non-LMU tickets. |
 
 For some events, non-LMU tickets are initially set as “to be approved” with their own unlimited quota. Malika may then approve selected registrations, such as TUM or Munich-based participants, and manually adjust the LMU quota. Two to three days before the event, the LMU and non-LMU quotas may be merged.
@@ -320,7 +369,7 @@ Copy the general questions from the previous event if you cloned an event type.
 | What faculty are you from?      | List            | Everyone   |
 | Please specify                  | Text            | Everyone   |
 
-If you are creating a new kind of event from scratch and need to recreate the questions, the lists are in the callout box below.
+If you are creating a new kind of event from scratch and need to recreate the questions, the lists are in the callout box below. Also make sure to ask instructor/organizer whether they need additional question to know more about their audience.
 
 > **NOTE:**
 >
@@ -371,6 +420,8 @@ To add conditional subquestions:
 
 ## Orders
 
+Only the following columns are relevant:
+
 ### All Orders
 
 Tickets that need to be approved appear here.
@@ -383,11 +434,11 @@ Order data can be downloaded as a sheet if needed, for example to send emails fr
 >
 > Delete downloaded data as soon as it is no longer needed. You are not allowed to keep people’s name and email addresses on your laptop or to use them for ny other purposes than this event. If you anticipate the need to send them follow up emails, this needs to be an optional questions in the form - a box people can tick to state that they wish to receive emails beyond the purpose of this event.
 
-### Check-in
+## Check-in
 
 Not needed.
 
-### Send Out Emails
+## Send Out Emails
 
 If personalized emails need to be sent, they can be specified in the pretix system.
 
@@ -419,7 +470,7 @@ Go to **Test mode** and click **Disable test mode**.
 
 Delete all fake tickets.
 
-check in with Malika: she will usually test again, give feedback, or approve the event to go online.
+Check in with Malika: she will usually test again, give feedback, or approve the event to go online.
 
 > **IMPORTANT:**
 >
