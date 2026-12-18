@@ -24,7 +24,7 @@ June 10, 2026
 
 ## Contributors
 
-Former research assistants Gracia Prüm, Dejana Damjanovic, and Martin Wiehr contributed to writing earlier documentation forming the basis of some of the chapter describing typical HiWi tasks.
+Former research assistants Gracia Prüm, Dejana Damjanovic, and Martin Wiehr contributed to writing earlier documentation forming the basis of some of the chapter describing typical HiWi tasks. Sara Lil Middleton, and Sarah von Grebmer zu Wolfsthurn mostly contributed the train the trainer chapter. Research assistants Vanshika Gautam and Chiara Wackermann currently maintain the manual.
 
 ## Licenses
 
