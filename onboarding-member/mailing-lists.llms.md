@@ -32,6 +32,8 @@ In the old mailing list system, we use to have custom welcome messages, some inc
 
 ## Community
 
+Copy email
+
 Dear new OSC community member
 
 Please take 5 min to fill out this onboarding survey to let us know your preferred mode of participation and type of activities:
@@ -58,6 +60,8 @@ Malika, OSC coordinator
 
 ## Members
 
+Copy email
+
 Dear new OSC member
 
 This is a mailing list for us to send you specific announcements (e.g. invitation to the annual members’ meeting) and for you to send each other opportunities or requests. If in doubt, you can email me with the text you would like to circulate at malika.ihle@lmu.de
@@ -66,6 +70,8 @@ Best wishes Malika, OSC coordinator
 
 ## Fellows
 
+Copy email
+
 Dear new OSC Fellow
 
 This is a mailing list for all fellows to exchange opportunities or requests. If in doubt, you can email me with the text you would like to circulate at malika.ihle@lmu.de
@@ -73,6 +79,8 @@ This is a mailing list for all fellows to exchange opportunities or requests. If
 Best wishes Malika, OSC coordinator
 
 ## Carpentry instructor
+
+Copy email
 
 Dear new Carpentry Instructor
 

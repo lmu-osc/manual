@@ -47,11 +47,21 @@ You will receive an **@lmu.de email account**. Malika will submit a ticket to th
 >
 > cc: HiWi, Malika
 >
+> ------------------------------------------------------------------------
+>
+> Copy email
+>
 > Dear IT service desk
+>
+>  
 >
 > My new research assistant XX requires / I require a @lmu.de email to be able to organize large Webinars with Zoom pro and be added as cohost to our events.
 >
+>  
+>
 > Could you please create their/my email / activate their/my Zoom pro account?
+>
+>  
 >
 > Name, Campus email, LRZ SSO.
 
