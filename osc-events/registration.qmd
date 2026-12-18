@@ -93,21 +93,14 @@ Usually remains unchanged if copied from another event.
 
 Usually remains unchanged if copied from another event.
 
-+-------------------------------------+----------------------------------------+
-| Field                               | Recommendation                         |
-+=====================================+========================================+
-| Email                               | Ask for the order email address twice. |
-+-------------------------------------+----------------------------------------+
-| Phone number                        | Do not ask.                            |
-+-------------------------------------+----------------------------------------+
-| Attendee names                      | Ask and require input.                 |
-+-------------------------------------+----------------------------------------+
-| Ask for email addresses per ticket  | Do not ask                             |
-+-------------------------------------+----------------------------------------+
-| Ask for company per ticket          | Do not ask                             |
-+-------------------------------------+----------------------------------------+
-| Ask for postal addresses per ticket | Do not ask                             |
-+-------------------------------------+----------------------------------------+
+| Field | Recommendation |
+|----|----|
+| Email | Ask for the order email address twice. |
+| Phone number | Do not ask. |
+| Attendee names | Ask and require input. |
+| Ask for email addresses per ticket | Do not ask. |
+| Ask for company per ticket | Do not ask. |
+| Ask for postal addresses per ticket | Do not ask. |
 
 ### Texts
 
@@ -370,12 +363,12 @@ If copied from another event, usually nothing needs to be changed here.
 
 Typical ticket types include:
 
-- Online ticket – member of an LMU unit sponsoring the OSC
-- Online ticket – LMU member
-- Online ticket – non-LMU member
-- In-person ticket – member of an LMU unit sponsoring the OSC
-- In-person ticket – LMU member
-- In-person ticket – non-LMU member
+- Online ticket – Member of an LMU unit sponsoring the OSC
+- Online ticket – LMU Member
+- Online ticket – Non-LMU Member
+- In-person ticket – Member of an LMU unit sponsoring the OSC
+- In-person ticket – LMU Member
+- In-person ticket – Non-LMU Member
 
 ### General Product Settings
 
@@ -557,7 +550,7 @@ Go to:
 - [ ] Return to the Dashboard.
 - [ ] Go to **Test mode** and click **Disable test mode**.
 - [ ] Delete all fake tickets.
-- [ ] check in with Malika: she will usually test again, give feedback, or approve the event to go online.
+- [ ] Check in with Malika: she will usually test again, give feedback, or approve the event to go online.
 
 ::: callout-important
 Do NOT test the system without enabling the test mode (which can still be activated if the shop is live). We cannot delete test tickets that were created as real tickets and this affects our statistics.
