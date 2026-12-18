@@ -494,7 +494,7 @@
     "href": "financial-procedures/income.html#invoice-for-osc-services",
     "title": "Income",
     "section": "Invoice for OSC Services",
-    "text": "Invoice for OSC Services\nWhen invoicing for the services provided by the OSC:\n\nObtain a BKZ Number\n\nObtain a BKZ number from:\nOSC Back Office → Finanzuebersicht-Financial_Overview → BKZ\n\nCreate the Invoice\n\nUse the OSC invoice template.\nThe invoice must include:\n\nVAT number\nRechnung number\nBKZ number\nthe appropriate OSC income account:\n\nChoose the appropriate account depending on where the payment will come from.\n\nWithin LMUExternal Organisation\n\n\nIf the payment will be received from an LMU account, use:\nOSC-Einnahmen_LMU\nKapitel: 1507  TG: 41  AOst: 8000812  Kostenstelle: 110600\n\n\nFor services provided to an external organisation, use:\nOSC-Einnahmen-Ust\nKapitel: 1507  TG: 77  AOst: 805095-7  Kostenstelle: 11060200\n\n\n\n\nSubmit the Documentation\n\n\nComplete Muster 01 on red paper.\nSubmit Muster 01 to the Geschäftsstelle (GS) after sending the invoice.",
+    "text": "Invoice for OSC Services\nWhen invoicing for the services provided by the OSC:\n\nObtain a BKZ Number\n\nObtain a BKZ number from:\nOSC Back Office → Finanzuebersicht-Financial_Overview → BKZ\n\nCreate the Invoice\n\nUse the OSC invoice template.\nThe invoice must include:\n\nVAT number\nRechnung number\nBKZ number\nthe appropriate OSC income account:\n\nChoose the appropriate account depending on where the payment will come from. From 01.01.2027, we need to ask our administration whether or not we need to add VAT or not to our invoice.\n\nWithin LMUExternal Organisation\n\n\nIf the payment will be received from an LMU account, use:\nOSC-Einnahmen_LMU\nKapitel: 1507  TG: 41  AOst: 8000812  Kostenstelle: 110600\n\n\nFor services provided to an external organisation, use:\nOSC-Einnahmen-Ust\nKapitel: 1507  TG: 77  AOst: 805095-7  Kostenstelle: 11060200\n\n\n\n\nSubmit the Documentation\n\n\nComplete Muster 01 on red paper.\nSubmit Muster 01 to the Geschäftsstelle (GS) after sending the invoice.",
     "crumbs": [
       "Home",
       "Financial procedures",
@@ -3650,9 +3650,9 @@
   {
     "objectID": "financial-procedures/business-travel.html",
     "href": "financial-procedures/business-travel.html",
-    "title": "Reimbursement of Business Travel for OSC Staff",
+    "title": "Submitting Requests for & Reimbursement of Business Travel for OSC Staff",
     "section": "",
-    "text": "This page outlines the documents required for reimbursement of business travel by OSC staff.",
+    "text": "Business and training trips must be generally approved before departure. In the Department of Psychology trip requests are submitted via the platform of travelLMU: https://digital.verwaltung.uni-muenchen.de/\n\n\n\nTraveler: Submits application\nSupervisor: Approves the request\nAuthorized Officer: Enters the transaction, verifies funding, and forwards the request to the travel expense department.\n\n\n\n\n\n\n\nNoteWho is an Authorized Officer?\n\n\n\n\n\nThis role cannot be performed by the secretariats but must be carried out by a professor or project manager.\n\n\n\n\n\n\nAnyone with a lmu.de email address can use travelLMU. For security reasons, access to travelLMU requires the following two prerequisites:\n\nConnection to the MWN or the LMU Administrative Network (if necessary, via VPN).\n\nFurther information on VPN access is available online.\nIf you want to log in on your laptop or tablet, please use the edu-VPN Client. With the OpenVPN Client this is not possible as for now. You can install the edu-VPN Client over the Workspace ONE Intelligent Hub.\n\nActivated multi-factor authentication (MFA) using an authenticator app on your smartphone or a Yubikey/Passkey.\n\nFurther information on setting up MFA is available below and online.\n\n\n\n\n\n\n\n\nNoteHow to activate MFA\n\n\n\n\n\n\nIf you do not use MFA, you need to register a security factor (Authenticator-App; Yubikey/Passkey) via the LMU MFA-Enrollment-App (MFA-Enrollment).\nA free Yubikey-order is possible via the Service-Portal\nIf travelLMU can’t be selected yet, you can put campusLMU instead.\n\n\n\n\n\n\nIf you have questions or problems, please contact your department’s administrative office first. If your question cannot be resolved, please contact your administrative office management (Geschäftsstellenleitung) by email. They will support you and initiate the necessary steps.\nIf you require technical support, please contact it.support@verwaltung-uni-muenchen.de\n\n\n\nMore information and training material: Digitalization of the Business Travel Process | ZUV Serviceportal\n\n\n\n\nThe following bullet points outline the documents required for reimbursement of business travel by OSC staff.\n\n\n\n\n\n\nImportant\n\n\n\n\nReimbursements are not possible via travelLMU.\nIt is mandatory to submit the receipts & comparison offers for all travels with reimbursement.\nIf you waive the reimbursement option in travelLMU, you will NOT be able to switch to the “with reimbursement” option later during the settlement process!\n\n\n\n\n\n\n\n\n\nCaution\n\n\n\n\nUser data must not be shared. If administrative offices fill out the application on behalf of the traveler, the following option must be selected: “I am submitting this travel request on behalf of someone else. I have the appropriate power of attorney.”\nFor reimbursement purposes, only the amounts entered in the form are considered; not all uploaded receipts are taken into account.\n\nExample: If the amount for taxi fare was not entered under “Travel Expenses,” that amount will not be reimbursed, even if a taxi receipt was uploaded as proof.\n\n\n\n\n\n\n\n\n\n\nNoteWho has access to the receipts?\n\n\n\n\n\n\nOnly travellers and the travel expense account can access the receipts as for now\nThe roles in the tool neither include the office management nor the secretary\n\nYou can include them into the process, if it is regulated internally within the chair that the supervisor forwards the process in the tool to the chair assistant as the ‘authorized manager’\n\nThe secretary then enters the AOST and gives the process back to the supervisor so that they can either pass the business trip to the travel expense office in a personal union as the official person in charge of management or appoint an official person in charge of management (e.g., project manager / project admin)",
     "crumbs": [
       "Home",
       "Financial procedures",
@@ -3660,11 +3660,35 @@
     ]
   },
   {
-    "objectID": "financial-procedures/business-travel.html#required-documents",
-    "href": "financial-procedures/business-travel.html#required-documents",
-    "title": "Reimbursement of Business Travel for OSC Staff",
-    "section": "Required Documents",
-    "text": "Required Documents\nFor reimbursement of business travel, complete and submit:\n\nMuster 70\nMuster 71\nall relevant receipts and proof of payment",
+    "objectID": "financial-procedures/business-travel.html#required-steps",
+    "href": "financial-procedures/business-travel.html#required-steps",
+    "title": "Submitting Requests for & Reimbursement of Business Travel for OSC Staff",
+    "section": "",
+    "text": "Traveler: Submits application\nSupervisor: Approves the request\nAuthorized Officer: Enters the transaction, verifies funding, and forwards the request to the travel expense department.\n\n\n\n\n\n\n\nNoteWho is an Authorized Officer?\n\n\n\n\n\nThis role cannot be performed by the secretariats but must be carried out by a professor or project manager.",
+    "crumbs": [
+      "Home",
+      "Financial procedures",
+      "Business Travel"
+    ]
+  },
+  {
+    "objectID": "financial-procedures/business-travel.html#how-to-access-travellmu",
+    "href": "financial-procedures/business-travel.html#how-to-access-travellmu",
+    "title": "Submitting Requests for & Reimbursement of Business Travel for OSC Staff",
+    "section": "",
+    "text": "Anyone with a lmu.de email address can use travelLMU. For security reasons, access to travelLMU requires the following two prerequisites:\n\nConnection to the MWN or the LMU Administrative Network (if necessary, via VPN).\n\nFurther information on VPN access is available online.\nIf you want to log in on your laptop or tablet, please use the edu-VPN Client. With the OpenVPN Client this is not possible as for now. You can install the edu-VPN Client over the Workspace ONE Intelligent Hub.\n\nActivated multi-factor authentication (MFA) using an authenticator app on your smartphone or a Yubikey/Passkey.\n\nFurther information on setting up MFA is available below and online.\n\n\n\n\n\n\n\n\nNoteHow to activate MFA\n\n\n\n\n\n\nIf you do not use MFA, you need to register a security factor (Authenticator-App; Yubikey/Passkey) via the LMU MFA-Enrollment-App (MFA-Enrollment).\nA free Yubikey-order is possible via the Service-Portal\nIf travelLMU can’t be selected yet, you can put campusLMU instead.\n\n\n\n\n\n\nIf you have questions or problems, please contact your department’s administrative office first. If your question cannot be resolved, please contact your administrative office management (Geschäftsstellenleitung) by email. They will support you and initiate the necessary steps.\nIf you require technical support, please contact it.support@verwaltung-uni-muenchen.de\n\n\n\nMore information and training material: Digitalization of the Business Travel Process | ZUV Serviceportal",
+    "crumbs": [
+      "Home",
+      "Financial procedures",
+      "Business Travel"
+    ]
+  },
+  {
+    "objectID": "financial-procedures/business-travel.html#reimbursement-of-business-travel-for-osc-staff",
+    "href": "financial-procedures/business-travel.html#reimbursement-of-business-travel-for-osc-staff",
+    "title": "Submitting Requests for & Reimbursement of Business Travel for OSC Staff",
+    "section": "",
+    "text": "The following bullet points outline the documents required for reimbursement of business travel by OSC staff.\n\n\n\n\n\n\nImportant\n\n\n\n\nReimbursements are not possible via travelLMU.\nIt is mandatory to submit the receipts & comparison offers for all travels with reimbursement.\nIf you waive the reimbursement option in travelLMU, you will NOT be able to switch to the “with reimbursement” option later during the settlement process!\n\n\n\n\n\n\n\n\n\nCaution\n\n\n\n\nUser data must not be shared. If administrative offices fill out the application on behalf of the traveler, the following option must be selected: “I am submitting this travel request on behalf of someone else. I have the appropriate power of attorney.”\nFor reimbursement purposes, only the amounts entered in the form are considered; not all uploaded receipts are taken into account.\n\nExample: If the amount for taxi fare was not entered under “Travel Expenses,” that amount will not be reimbursed, even if a taxi receipt was uploaded as proof.\n\n\n\n\n\n\n\n\n\n\nNoteWho has access to the receipts?\n\n\n\n\n\n\nOnly travellers and the travel expense account can access the receipts as for now\nThe roles in the tool neither include the office management nor the secretary\n\nYou can include them into the process, if it is regulated internally within the chair that the supervisor forwards the process in the tool to the chair assistant as the ‘authorized manager’\n\nThe secretary then enters the AOST and gives the process back to the supervisor so that they can either pass the business trip to the travel expense office in a personal union as the official person in charge of management or appoint an official person in charge of management (e.g., project manager / project admin)",
     "crumbs": [
       "Home",
       "Financial procedures",
@@ -3674,9 +3698,9 @@
   {
     "objectID": "financial-procedures/business-travel.html#payment-information",
     "href": "financial-procedures/business-travel.html#payment-information",
-    "title": "Reimbursement of Business Travel for OSC Staff",
+    "title": "Submitting Requests for & Reimbursement of Business Travel for OSC Staff",
     "section": "Payment Information",
-    "text": "Payment Information\nFor travel expenses:\n\nBuchungsstelle: 428 (if the staff member has a contract)\nKostenart: 68519 (LMU employees)\n\n\n\n\n\n\n\nNote\n\n\n\nAfter reimbursement is processed, scan and archive the relevant documents in LRZ Sync & Share → OSC Back Office and submit the original paperwork to the relevant person or department.",
+    "text": "Payment Information\nFor travel expenses:\n\nBuchungsstelle: 428 (if the staff member has a contract)\nKostenart: 68519 (LMU employees)\n\n\n\n\n\n\n\nNote\n\n\n\nAfter reimbursement is processed, scan and archive the relevant documents in LRZ Sync & Share → OSC Back Office.",
     "crumbs": [
       "Home",
       "Financial procedures",
