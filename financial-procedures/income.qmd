@@ -25,7 +25,7 @@ The invoice must include:
 - **BKZ number**
 - the appropriate **OSC income account**:
 
-Choose the appropriate account depending on where the payment will come from.
+Choose the appropriate account depending on where the payment will come from. From 01.01.2027, we need to ask our administration whether or not we need to add VAT or not to our invoice.
 
 ::: {.panel-tabset}
 
