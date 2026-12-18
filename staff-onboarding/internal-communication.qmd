@@ -47,6 +47,8 @@ to : <it-servicedesk@lmu.de>
 
 cc: HiWi, Malika
 
+---
+
 <button class="btn btn-primary copy-email" data-email="email-lmu-email">
   <i class="bi bi-clipboard"></i> Copy email
 </button>
@@ -54,11 +56,11 @@ cc: HiWi, Malika
 ::: {#email-lmu-email}
 
 Dear IT service desk
-
+<p>&nbsp;</p>
 My new research assistant XX requires / I require a \@lmu.de email to be able to organize large Webinars with Zoom pro and be added as cohost to our events.
-
+<p>&nbsp;</p>
 Could you please create their/my email / activate their/my Zoom pro account?
-
+<p>&nbsp;</p>
 Name, Campus email, LRZ SSO.
 :::
 :::
